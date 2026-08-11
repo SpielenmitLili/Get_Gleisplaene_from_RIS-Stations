@@ -1,7 +1,10 @@
 ## Get_Gleisplaene_from_RIS-Stations
 
 Die Anwendung dient dazu Gleispläne von Bahnhöfen der DB Infrago herunterzuladen. 
-Voraussetzung ist, dass dem User eine JSON aus [RIS::Stations](https://developers.deutschebahn.com/db-api-marketplace/apis/product/ris-stations/api/ris-stations#/RISStations_12911/overview) vorliegt, sodass eine Liste der aktuellen RIL100 Abkürzungen daraus generiert werden kann. 
+Dabei werden aus einem json-Export von [RIS::Stations](https://developers.deutschebahn.com/db-api-marketplace/apis/product/ris-stations/api/ris-stations#/RISStations_12911/overview) Stationen welche über einen RIL-Code verfügen, herausgefiltert und die zugehörigen Gleispläne von [Trassenfinder](https://trassenfinder.de/) heruntergeladen. 
+Das Projekt liefert die oben erwähnte json nicht mit, diese muss vom User selbst bereitgestellt werden.
+
+This project is not affiliated with Deutsche Bahn or any of its subsidiaries.
 
 ## Nutzung
 1. Projekt herunterladen. 

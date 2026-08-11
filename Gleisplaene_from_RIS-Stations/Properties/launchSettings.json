@@ -1,8 +1,7 @@
 {
   "profiles": {
     "Gleisplaene_from_RIS-Stations": {
-      "commandName": "Project",
-      "commandLineArgs": "\"C:\\Users\\Lili-Lola\\Downloads\\ris-stations-2025-07-09.json\""
+      "commandName": "Project"
     }
   }
 }

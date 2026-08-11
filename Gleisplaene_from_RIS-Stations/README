@@ -1,0 +1,8 @@
+# Usage
+
+- Run .exe file from bin\Release\net10.0-windows7.0\ with location of ris-stations-JSON-Export as argument
+- The downloaded files can be found in folder downloaded inside of the location of the program
+
+# Important
+
+- This program is compiled for Windows (version 7 or higher). The program should also run on Linux and MacOS, but is neither compiled for it nor it's tested on this both OS'ses.

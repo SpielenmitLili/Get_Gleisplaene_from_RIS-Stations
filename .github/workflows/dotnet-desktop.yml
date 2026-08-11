@@ -51,16 +51,16 @@ jobs:
         run: |
           Compress-Archive `
             -Path publish\* `
-            -DestinationPath Gleisplaene_from_RIS-Stations_winx64.zip
+            -DestinationPath Gleisplaene_from_RIS-Stations_win-x64.zip
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: Gleisplaene_from_RIS-Stations
-          path: Gleisplaene_from_RIS-Stations_winx64.zip
+          path: Gleisplaene_from_RIS-Stations_win-x64.zip
 
       - name: Create Release
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: Gleisplaene_from_RIS-Stations_winx64.zip
+          files: Gleisplaene_from_RIS-Stations_winx-64.zip
